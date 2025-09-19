@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adrian Guimarães | Cybersecurity Specialist</title>
+    
+    <!-- Meta Tags -->
+    <meta name="description" content="Especialista em Cibersegurança com foco em Penetration Testing, análise de vulnerabilidades e hardening de sistemas Linux.">
+    <meta name="keywords" content="cibersegurança, penetration testing, ethical hacking, OSINT, vulnerabilidades, Adrian Guimarães">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-text">Initializing security protocols...</div>
+            <div class="loader-progress"></div>
+        </div>
+    </div>
+
+    <!-- Matrix Background -->
+    <canvas id="matrix"></canvas>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <div class="logo">root@adrian:~#</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">./home</a></li>
+                <li><a href="#about" class="nav-link">./about</a></li>
+                <li><a href="#skills" class="nav-link">./skills</a></li>
+                <li><a href="#projects" class="nav-link">./projects</a></li>
+                <li><a href="#contact" class="nav-link">./contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+                <i class="fas fa-terminal" id="themeIcon"></i>
+            </button>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu móvel">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="terminal-window fade-in">
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                        </div>
+                        <div class="terminal-title">adrian@cybersec: ~</div>
+                    </div>
+                    <div class="terminal-content">
+                        <div class="greeting">
+                            <div class="terminal-line">$ whoami</div>
+                            <div id="typewriter-name" class="typewriter">Adrian Guimarães de Sousa</div>
+                        </div>
+                        <div class="terminal-line">$ cat mission.txt</div>
+                        <p id="typewriter-mission">Cybersecurity Specialist | Penetration Tester | Digital Defense Expert</p>
+                        <br>
+                        <div class="terminal-line">$ ./engage_security_mode</div>
+                        <p><span class="terminal-line">[INFO]</span> Cybersecurity specialist ready to protect and defend digital assets</p>
+                        <p><span class="terminal-line">[SUCCESS]</span> Welcome to my digital portfolio<span class="cursor"></span></p>
+                        
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn btn-primary">./view_projects</a>
+                            <a href="#contact" class="btn btn-secondary">./establish_connection</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about">
+            <div class="container">
+                <div class="section-header">
+                    <div class="command-prompt">$ cat ./about/profile.txt</div>
+                    <h2 class="section-title fade-in">Adrian Guimarães de Sousa</h2>
+                    <p class="section-subtitle fade-in">Cybersecurity Specialist | Penetration Tester | Digital Defense Expert</p>
+                </div>
+                <div class="about-content">
+                    <div class="command-output fade-in">
+                        <div class="command-line">$ cat about.txt</div>
+                        <p>
+                            Especialista em cibersegurança com foco em <strong>análise de vulnerabilidades</strong>, 
+                            <strong>penetration testing</strong> e <strong>hardening de sistemas Linux</strong>. 
+                        </p>
+                        <br>
+                        <p>
+                            Experiência sólida em <strong>criptografia aplicada</strong>, segurança de redes, 
+                            implementação de firewalls e sistemas IDS/IPS. Proficiente em ferramentas como 
+                            <strong>Wireshark</strong>, <strong>Nmap</strong>, <strong>Metasploit</strong> e desenvolvimento 
+                            de scripts em Python para automação de testes de segurança.
+                        </p>
+                        <br>
+                        <p>
+                            Apaixonado por <strong>OSINT</strong>, análise forense digital e pela filosofia 
+                            de segurança através da transparência e educação. Sempre em busca de novos 
+                            desafios para fortalecer a defesa digital.
+                        </p>
+                        <br>
+                        <div class="command-line">$ uptime</div>
+                        <p>Protegendo sistemas há 5+ anos, 24/7 uptime mindset</p>
+                    </div>
+                    <div class="profile-stats fade-in">
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div>Sistemas<br>Protegidos</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">100%</div>
+                            <div>Sucesso em<br>Auditorias</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">24/7</div>
+                            <div>Monitoramento<br>Ativo</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">500+</div>
+                            <div>Vulnerabilidades<br>Descobertas</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills">
+            <div class="container">
+                <div class="section-header">
+                    <div class="command-prompt">$ sudo apt list --installed | grep security</div>
+                    <h2 class="section-title fade-in">Competências Técnicas</h2>
+                    <p class="section-subtitle fade-in">Ferramentas e tecnologias para defesa digital avançada</p>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-category fade-in">
+                        <h3><i class="fas fa-shield-alt"></i> Penetration Testing</h3>
+                        <ul class="skill-list">
+                            <li>Metasploit Framework</li>
+                            <li>Burp Suite Professional</li>
+                            <li>OWASP ZAP</li>
+                            <li>Nmap & Nessus</li>
+                            <li>SQLmap & XSS Testing</li>
+                            <li>Social Engineering Toolkit</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category fade-in">
+                        <h3><i class="fab fa-linux"></i> Linux & Systems</h3>
+                        <ul class="skill-list">
+                            <li>Kali Linux & Parrot OS</li>
+                            <li>System Hardening</li>
+                            <li>Shell Scripting (Bash)</li>
+                            <li>Docker & Containerization</li>
+                            <li>Log Analysis & SIEM</li>
+                            <li>Incident Response</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category fade-in">
+                        <h3><i class="fas fa-network-wired"></i> Network Security</h3>
+                        <ul class="skill-list">
+                            <li>Wireshark & Tcpdump</li>
+                            <li>Firewall Configuration</li>
+                            <li>IDS/IPS Implementation</li>
+                            <li>VPN & Tunneling</li>
+                            <li>Network Forensics</li>
+                            <li>Wireless Security</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category fade-in">
+                        <h3><i class="fas fa-lock"></i> Cryptography</h3>
+                        <ul class="skill-list">
+                            <li>PKI & Certificate Management</li>
+                            <li>Hash Functions & Digital Signatures</li>
+                            <li>Symmetric & Asymmetric Encryption</li>
+                            <li>SSL/TLS Configuration</li>
+                            <li>Cryptographic Protocols</li>
+                            <li>Key Management Systems</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category fade-in">
+                        <h3><i class="fas fa-code"></i> Programming</h3>
+                        <ul class="skill-list">
+                            <li>Python Security Tools</li>
+                            <li>JavaScript & Web Security</li>
+                            <li>C/C++ System Programming</li>
+                            <li>PowerShell Scripting</li>
+                            <li>Assembly Language</li>
+                            <li>Reverse Engineering</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category fade-in">
+                        <h3><i class="fas fa-search"></i> Intelligence & Analysis</h3>
+                        <ul class="skill-list">
+                            <li>OSINT Techniques</li>
+                            <li>Digital Forensics</li>
+                            <li>Malware Analysis</li>
+                            <li>Threat Intelligence</li>
+                            <li>Social Engineering</li>
+                            <li>Risk Assessment</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects">
+            <div class="container">
+                <div class="section-header">
+                    <div class="command-prompt">$ ls -la ./projects/</div>
+                    <h2 class="section-title fade-in">Projetos em Segurança</h2>
+                    <p class="section-subtitle fade-in">Soluções desenvolvidas para fortalecimento da segurança digital</p>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card fade-in">
+                        <div class="project-header">
+                            <div class="project-path">/projects/pentest-automation/</div>
+                            <h3 class="project-title">Automated Pentest Suite</h3>
+                        </div>
+                        <div class="project-content">
+                            <p class="project-description">
+                                Framework automatizado para testes de penetração, incluindo reconhecimento, 
+                                enumeração e exploração de vulnerabilidades. Interface web para gerenciamento 
+                                de campanhas e relatórios detalhados.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Flask</span>
+                                <span class="tech-tag">Nmap</span>
+                                <span class="tech-tag">SQLite</span>
+                                <span class="tech-tag">Docker</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                                <a href="#" class="btn">
+                                    <i class="fas fa-external-link-alt"></i> Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card fade-in">
+                        <div class="project-header">
+                            <div class="project-path">/projects/network-monitor/</div>
+                            <h3 class="project-title">Real-time Network Monitor</h3>
+                        </div>
+                        <div class="project-content">
+                            <p class="project-description">
+                                Sistema de monitoramento de rede em tempo real com detecção de anomalias, 
+                                alertas automáticos e dashboard interativo. Integração com sistemas SIEM 
+                                e capacidade de resposta automática a incidentes.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Scapy</span>
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">WebSocket</span>
+                                <span class="tech-tag">Redis</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                                <a href="#" class="btn">
+                                    <i class="fas fa-chart-line"></i> Dashboard
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card fade-in">
+                        <div class="project-header">
+                            <div class="project-path">/projects/crypto-toolkit/</div>
+                            <h3 class="project-title">Cryptographic Toolkit</h3>
+                        </div>
+                        <div class="project-content">
+                            <p class="project-description">
+                                Conjunto de ferramentas criptográficas para análise de algoritmos, 
+                                quebra de cifras clássicas e modernas, geração segura de chaves e 
+                                implementação de protocolos criptográficos personalizados.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">C++</span>
+                                <span class="tech-tag">OpenSSL</span>
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Assembly</span>
+                                <span class="tech-tag">Qt</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                                <a href="#" class="btn">
+                                    <i class="fas fa-download"></i> Download
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card fade-in">
+                        <div class="project-header">
+                            <div class="project-path">/projects/vuln-scanner/</div>
+                            <h3 class="project-title">Web Vulnerability Scanner</h3>
+                        </div>
+                        <div class="project-content">
+                            <p class="project-description">
+                                Scanner web avançado para identificação de vulnerabilidades OWASP Top 10, 
+                                incluindo XSS, SQL Injection, CSRF e outras falhas de segurança. 
+                                Relatórios detalhados com recomendações de correção.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Selenium</span>
+                                <span class="tech-tag">BeautifulSoup</span>
+                                <span class="tech-tag">Requests</span>
+                                <span class="tech-tag">JSON</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                                <a href="#" class="btn">
+                                    <i class="fas fa-bug"></i> Test Online
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card fade-in">
+                        <div class="project-header">
+                            <div class="project-path">/projects/osint-framework/</div>
+                            <h3 class="project-title">OSINT Investigation Framework</h3>
+                        </div>
+                        <div class="project-content">
+                            <p class="project-description">
+                                Framework completo para investigações OSINT com automação de coleta de dados, 
+                                análise de redes sociais, correlação de informações e geração de relatórios 
+                                visuais para investigações digitais.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Elasticsearch</span>
+                                <span class="tech-tag">D3.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                                <span class="tech-tag">APIs</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                                <a href="#" class="btn">
+                                    <i class="fas fa-search"></i> Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card fade-in">
+                        <div class="project-header">
+                            <div class="project-path">/projects/honeypot-system/</div>
+                            <h3 class="project-title">Distributed Honeypot Network</h3>
+                        </div>
+                        <div class="project-content">
+                            <p class="project-description">
+                                Sistema distribuído de honeypots para captura e análise de ataques, 
+                                com machine learning para identificação de padrões maliciosos e 
+                                compartilhamento de threat intelligence em tempo real.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Go</span>
+                                <span class="tech-tag">Docker</span>
+                                <span class="tech-tag">ML</span>
+                                <span class="tech-tag">Kafka</span>
+                                <span class="tech-tag">Grafana</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                                <a href="#" class="btn">
+                                    <i class="fas fa-shield-alt"></i> Deploy
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <div class="section-header">
+                    <div class="command-prompt">$ ./initiate_secure_communication.sh</div>
+                    <h2 class="section-title fade-in">Estabelecer Conexão</h2>
+                    <p class="section-subtitle fade-in">Pronto para colaborar em projetos de segurança digital</p>
+                </div>
+                
+                <div class="contact-form fade-in">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">> enter your name:</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">> enter your email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">> enter subject:</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">> enter your message:</label>
+                            <textarea id="message" name="message" required placeholder="Digite sua mensagem aqui... Projetos de segurança, consultorias ou colaborações são sempre bem-vindos!"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i> ./send_secure_message
+                        </button>
+                    </form>
+                </div>
+
+                <div class="contact-info fade-in">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <h4>Email Seguro</h4>
+                        <p>adrian@cybersec.dev</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-key"></i>
+                        <h4>PGP Key ID</h4>
+                        <p>**** **** **** ****</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Localização</h4>
+                        <p>São Paulo, Brazil</p>
+                    </div>
+                </div>
+
+                <div class="social-links fade-in">
+                    <a href="https://github.com/adrianguimaraes" class="social-link" target="_blank" rel="noopener" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/adrianguimaraes" class="social-link" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:adrian@cybersec.dev" class="social-link" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://twitter.com/adriancybersec" class="social-link" target="_blank" rel="noopener" aria-label="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://t.me/adriancybersec" class="social-link" target="_blank" rel="noopener" aria-label="Telegram">
+                        <i class="fab fa-telegram"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="terminal-prompt">
+                root@adrian:/home/portfolio# uptime<br>
+                <span style="color: var(--text-secondary);">System operational since 2019 | Security first, always.</span><br>
+                <span class="cursor"></span>
+            </div>
+            <p style="margin-top: 1rem; color: var(--text-secondary); font-size: 0.8rem;">
+                © 2025 Adrian Guimarães de Sousa. Secure by design, powered by passion for cybersecurity.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container">
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <div class="chatbot-status"></div>
+                <span>Security Assistant - Adrian's Portfolio</span>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="message bot">
+                    Olá! Sou o assistente de segurança do Adrian. Posso responder perguntas sobre suas competências em cibersegurança, projetos, experiência e muito mais. Como posso te ajudar?
+                </div>
+            </div>
+            <div class="chatbot-input-container">
+                <input type="text" class="chatbot-input" id="chatbotInput" placeholder="Digite sua pergunta...">
+            </div>
+        </div>
+        <button class="chatbot-trigger" id="chatbotTrigger">
+            <i class="fas fa-shield-alt"></i>
+        </button>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
