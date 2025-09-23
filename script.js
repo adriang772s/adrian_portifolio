@@ -163,11 +163,11 @@ class CyberPortfolio {
             'carreira': 'Minha trajetória inclui trabalhos como analista de segurança, pentester, consultor e desenvolvedor de ferramentas de segurança. Sempre focado em estar atualizado com as últimas ameaças.',
             'tempo': 'Atuo na área há mais de 5 anos, sempre me mantendo atualizado com as últimas tendências e ameaças do cenário de cibersegurança.',
             
-            // Contato
-            'contato': 'Você pode entrar em contato comigo através do formulário no site, enviando um email para adrian@cybersec.dev ou me encontrando nas redes sociais listadas no portfólio.',
-            'email': 'Meu email principal é adrian@cybersec.dev. Também respondo através do formulário de contato aqui no site!',
-            'telefone': 'Para contato direto, prefira o email adrian@cybersec.dev ou use o formulário de contato. Retorno rapidamente!',
-            'whatsapp': 'O melhor canal é o email adrian@cybersec.dev. Uso o Whatsapp apenas para clientes em projetos ativos.',
+            // Contato - CORRIGIDO
+            'contato': 'Você pode entrar em contato comigo através do formulário no site, enviando um email para aadrian772s@gmail.com ou me encontrando nas redes sociais listadas no portfólio.',
+            'email': 'Meu email principal é aadrian772s@gmail.com. Também respondo através do formulário de contato aqui no site!',
+            'telefone': 'Para contato direto, prefira o email aadrian772s@gmail.com ou use o formulário de contato. Retorno rapidamente!',
+            'whatsapp': 'O melhor canal é o email aadrian772s@gmail.com. Uso o Whatsapp apenas para clientes em projetos ativos.',
             
             // Serviços
             'servicos': 'Ofereço diversos serviços: pentests completos, auditoria de segurança, consultoria especializada, treinamentos corporativos, desenvolvimento de ferramentas personalizadas e análise forense digital.',
@@ -242,7 +242,7 @@ class CyberPortfolio {
                 return 'O tempo varia conforme a complexidade do projeto. Um pentest básico pode levar de 3-5 dias, enquanto auditorias completas podem precisar de 2-3 semanas. Sempre defino prazos realistas no início.';
             }
             
-            return 'Interessante! Para informações mais específicas sobre esse assunto, recomendo usar o formulário de contato ou me enviar um email diretamente em adrian@cybersec.dev. Assim posso dar uma resposta mais detalhada e personalizada!';
+            return 'Interessante! Para informações mais específicas sobre esse assunto, recomendo usar o formulário de contato ou me enviar um email diretamente em aadrian772s@gmail.com. Assim posso dar uma resposta mais detalhada e personalizada!';
         };
         
         input.addEventListener('keypress', (e) => {
@@ -277,7 +277,7 @@ class CyberPortfolio {
                 subject: formData.get('subject'),
                 message: formData.get('message'),
                 timestamp: new Date().toLocaleString('pt-BR'),
-                recipientEmail: 'aadrian772s@gmail.com'
+                recipientEmail: 'aadrian772s@gmail.com' // EMAIL CORRETO
             };
             
             submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Enviando...';
@@ -296,7 +296,8 @@ class CyberPortfolio {
                 
             } catch (error) {
                 console.error('Erro ao enviar email:', error);
-                this.showNotification('❌ Erro ao enviar mensagem. Tente novamente ou envie diretamente para adrian@cybersec.dev', 'error');
+                // MENSAGEM DE ERRO COM EMAIL CORRETO
+                this.showNotification('❌ Erro ao enviar mensagem. Tente novamente ou envie diretamente para aadrian772s@gmail.com', 'error');
             } finally {
                 submitBtn.innerHTML = originalText;
                 submitBtn.disabled = false;
@@ -317,7 +318,7 @@ class CyberPortfolio {
                 'service_cybersec', // Service ID (configure no EmailJS)
                 'template_contact', // Template ID (configure no EmailJS)
                 {
-                    to_email: 'aadrian772s@gmail.com',
+                    to_email: 'aadrian772s@gmail.com', // EMAIL CORRETO
                     from_name: data.name,
                     from_email: data.email,
                     reply_to: data.email,
@@ -419,7 +420,7 @@ class CyberPortfolio {
 document.addEventListener('DOMContentLoaded', () => {
     // 🔑 INICIALIZA O EMAILJS - SUBSTITUA "SUA_PUBLIC_KEY_AQUI" PELA SUA CHAVE REAL
     if (typeof emailjs !== 'undefined') {
-        emailjs.init("_2hOPCupnkuwrGC_G"); // ← COLOQUE SUA PUBLIC KEY AQUI
+        emailjs.init("n72pm_w8_fSo591wd"); // ← COLOQUE SUA PUBLIC KEY AQUI
         console.log('📧 EmailJS inicializado com sucesso!');
     } else {
         console.warn('⚠️ EmailJS não carregado. Verifique se o script está incluído no HTML.');
